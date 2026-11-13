@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "categories": {
+    "research-writing": "科研论证与论文写作",
+    "academic-english": "学术英语与表达"
+  },
+  "books": [
+    {
+      "id": "ws-2012",
+      "source_id": "WS",
+      "category": "research-writing",
+      "title": "Writing Science: How to Write Papers That Get Cited and Proposals That Get Funded",
+      "authors": [
+        "Joshua Schimel"
+      ],
+      "edition": null,
+      "year": 2012,
+      "year_note": null,
+      "tags": [
+        "argumentation",
+        "story",
+        "revision"
+      ],
+      "page_count": 236,
+      "source_cards_count": 35,
+      "directory": "books/research-writing/ws-2012",
+      "local_pdf": "books/research-writing/ws-2012/source.pdf",
+      "pdf": null,
+      "bytes": 1561997,
+      "sha256": "d1f9a60be3b9532c71079c9233e0d0eab9fc1b826888a046d038770064fe1e60",
+      "rights_status": "public_redistribution_unconfirmed",
+      "source_cards": "references/sources/WS.md",
+      "method_status": "existing_extraction_with_recorded_coverage"
+    },
+    {
+      "id": "wsra-2e-2013",
+      "source_id": "WSRA",
+      "category": "research-writing",
+      "title": "Writing Scientific Research Articles: Strategy and Steps",
+      "authors": [
+        "Margaret Cargill",
+        "Patrick O’Connor"
+      ],
+      "edition": 2,
+      "year": 2013,
+      "year_note": null,
+      "tags": [
+        "imrad",
+        "drafting",
+        "revision"
+      ],
+      "page_count": 244,
+      "source_cards_count": 35,
+      "directory": "books/research-writing/wsra-2e-2013",
+      "local_pdf": "books/research-writing/wsra-2e-2013/source.pdf",
+      "pdf": null,
+      "bytes": 16908320,
+      "sha256": "2648a2539addbba2adf6f60104f11e693c2272106e929172de33e1265f162202",
+      "rights_status": "public_redistribution_unconfirmed",
+      "source_cards": "references/sources/WSRA.md",
+      "method_status": "existing_extraction_with_recorded_coverage"
+    },
+    {
+      "id": "awg-3e-2012",
+      "source_id": "AWG",
+      "category": "academic-english",
+      "title": "Academic Writing for Graduate Students: Essential Tasks and Skills",
+      "authors": [
+        "John M. Swales",
+        "Christine B. Feak"
+      ],
+      "edition": 3,
+      "year": 2012,
+      "year_note": null,
+      "tags": [
+        "graduate-writing",
+        "genre",
+        "language"
+      ],
+      "page_count": 430,
+      "source_cards_count": 44,
+      "directory": "books/academic-english/awg-3e-2012",
+      "local_pdf": "books/academic-english/awg-3e-2012/source.pdf",
+      "pdf": null,
+      "bytes": 12545108,
+      "sha256": "828ac33c0840901ea009855a6fa07def41f45c8f471231907f61db5dcded1bdb",
+      "rights_status": "public_redistribution_unconfirmed",
+      "source_cards": "references/sources/AWG.md",
+      "method_status": "existing_extraction_with_recorded_coverage"
+    },
+    {
+      "id": "srw-2e",
+      "source_id": "SRW",
+      "category": "academic-english",
+      "title": "Science Research Writing: For Native and Non-Native Speakers of English",
+      "authors": [
+        "Hilary Glasman-Deal"
+      ],
+      "edition": 2,
+      "year": 2020,
+      "year_note": "编目2020，版权2021；保留两个年份，不视为不同版次。",
+      "tags": [
+        "research-articles",
+        "imrad",
+        "language"
+      ],
+      "page_count": 385,
+      "source_cards_count": 43,
+      "directory": "books/academic-english/srw-2e",
+      "local_pdf": "books/academic-english/srw-2e/source.pdf",
+      "pdf": null,
+      "bytes": 8128696,
+      "sha256": "0df719bf67eaa4f930a2463d020442415a85d531d52f415d747d40e95246566c",
+      "rights_status": "public_redistribution_unconfirmed",
+      "source_cards": "references/sources/SRW.md",
+      "method_status": "existing_extraction_with_recorded_coverage"
+    }
+  ]
+}

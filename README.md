@@ -50,6 +50,7 @@ $scientific-writing 检查这段 Discussion 的解释和局限是否与结果对
 | [references/writing-options.md](references/writing-options.md) | 不同写法的适用条件与选择流程 |
 | [references/source-notes.md](references/source-notes.md) | 教材版本、页码约定、来源问题及跨书差异 |
 | [references/sources/](references/sources/) | 四本教材的来源卡与阅读覆盖记录 |
+| [books/](books/README.md) | 可持续扩充的分类书库、版本索引与原文归档状态 |
 
 ## 教材来源
 
@@ -62,7 +63,7 @@ $scientific-writing 检查这段 Discussion 的解释和局限是否与结果对
 
 来源卡是本项目对原书方法的中文概括，保留适用条件、操作步骤、限制与例外，以及书内页码和提取所用 PDF 的物理页码。跨书执行建议属于本项目综合设计，可选写法名称属于整理者归纳；两者均不能反向引用为教材作者原话。
 
-本仓库不包含原书 PDF、完整转载文章、练习页或扫描页图。原书权利归各自权利人；本仓库目前未指定开源许可证。
+[分类书库](books/README.md)记录现有四本教材，并支持继续增加新书。公开仓库当前不提供这四本教材的完整 PDF、完整转载文章、练习页或扫描页图；本地原文归档状态见各书目卡。原书权利归各自权利人；本仓库目前未指定开源许可证。
 
 ## 验证与边界
 
