@@ -5,3 +5,9 @@ __pycache__/
 *.pdf
 .env
 .env.*
+
+# PDFs approved for public redistribution by the maintainer
+!books/research-writing/ws-2012/source.pdf
+!books/research-writing/wsra-2e-2013/source.pdf
+!books/academic-english/awg-3e-2012/source.pdf
+!books/academic-english/srw-2e/source.pdf

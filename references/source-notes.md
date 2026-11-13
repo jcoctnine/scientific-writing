@@ -13,7 +13,7 @@
 | WSRA | Cargill与O’Connor，Writing Scientific Research Articles: Strategy and Steps，第2版，2013 | [方法卡与阅读覆盖](sources/WSRA.md) |
 | SRW | Glasman-Deal，Science Research Writing，第2版；编目2020、版权2021 | [方法卡与阅读覆盖](sources/SRW.md) |
 
-方法卡中的“书内”是印刷页码，“PDF”是提取所用文件从第一页起计的物理页码。AWG有重复页等文件问题，不能使用全书统一偏移；页码不能直接用于其他版本。下列页数和SHA-256用于识别提取所依据的文件；仓库不提供原书PDF。写作时无需读取原PDF，需要原页核对时使用可访问的对应版本。
+方法卡中的“书内”是印刷页码，“PDF”是提取所用文件从第一页起计的物理页码。AWG有重复页等文件问题，不能使用全书统一偏移；页码不能直接用于其他版本。下列页数和SHA-256用于识别提取所依据的文件；对应原书PDF及版本信息见[分类书库](../books/README.md)。写作时无需默认读取原PDF，需要原页核对时使用书库中的对应版本。
 
 - **WS**：*Writing Science*；236页；SHA-256 `d1f9a60be3b9532c71079c9233e0d0eab9fc1b826888a046d038770064fe1e60`。
 - **AWG**：*Academic Writing for Graduate Students*，第3版；430页；SHA-256 `828ac33c0840901ea009855a6fa07def41f45c8f471231907f61db5dcded1bdb`。

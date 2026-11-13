@@ -25,12 +25,14 @@
       "source_cards_count": 35,
       "directory": "books/research-writing/ws-2012",
       "local_pdf": "books/research-writing/ws-2012/source.pdf",
-      "pdf": null,
+      "pdf": "books/research-writing/ws-2012/source.pdf",
       "bytes": 1561997,
       "sha256": "d1f9a60be3b9532c71079c9233e0d0eab9fc1b826888a046d038770064fe1e60",
-      "rights_status": "public_redistribution_unconfirmed",
+      "rights_status": "public_redistribution_authorized_by_maintainer",
       "source_cards": "references/sources/WS.md",
-      "method_status": "existing_extraction_with_recorded_coverage"
+      "method_status": "existing_extraction_with_recorded_coverage",
+      "rights_confirmation_date": "2026-11-13",
+      "rights_note": "仓库维护者确认已获得本PDF的公开再分发授权；未提供可据以推定其他使用权限的具体许可条款。"
     },
     {
       "id": "wsra-2e-2013",
@@ -53,12 +55,14 @@
       "source_cards_count": 35,
       "directory": "books/research-writing/wsra-2e-2013",
       "local_pdf": "books/research-writing/wsra-2e-2013/source.pdf",
-      "pdf": null,
+      "pdf": "books/research-writing/wsra-2e-2013/source.pdf",
       "bytes": 16908320,
       "sha256": "2648a2539addbba2adf6f60104f11e693c2272106e929172de33e1265f162202",
-      "rights_status": "public_redistribution_unconfirmed",
+      "rights_status": "public_redistribution_authorized_by_maintainer",
       "source_cards": "references/sources/WSRA.md",
-      "method_status": "existing_extraction_with_recorded_coverage"
+      "method_status": "existing_extraction_with_recorded_coverage",
+      "rights_confirmation_date": "2026-11-13",
+      "rights_note": "仓库维护者确认已获得本PDF的公开再分发授权；未提供可据以推定其他使用权限的具体许可条款。"
     },
     {
       "id": "awg-3e-2012",
@@ -81,12 +85,14 @@
       "source_cards_count": 44,
       "directory": "books/academic-english/awg-3e-2012",
       "local_pdf": "books/academic-english/awg-3e-2012/source.pdf",
-      "pdf": null,
+      "pdf": "books/academic-english/awg-3e-2012/source.pdf",
       "bytes": 12545108,
       "sha256": "828ac33c0840901ea009855a6fa07def41f45c8f471231907f61db5dcded1bdb",
-      "rights_status": "public_redistribution_unconfirmed",
+      "rights_status": "public_redistribution_authorized_by_maintainer",
       "source_cards": "references/sources/AWG.md",
-      "method_status": "existing_extraction_with_recorded_coverage"
+      "method_status": "existing_extraction_with_recorded_coverage",
+      "rights_confirmation_date": "2026-11-13",
+      "rights_note": "仓库维护者确认已获得本PDF的公开再分发授权；未提供可据以推定其他使用权限的具体许可条款。"
     },
     {
       "id": "srw-2e",
@@ -108,12 +114,14 @@
       "source_cards_count": 43,
       "directory": "books/academic-english/srw-2e",
       "local_pdf": "books/academic-english/srw-2e/source.pdf",
-      "pdf": null,
+      "pdf": "books/academic-english/srw-2e/source.pdf",
       "bytes": 8128696,
       "sha256": "0df719bf67eaa4f930a2463d020442415a85d531d52f415d747d40e95246566c",
-      "rights_status": "public_redistribution_unconfirmed",
+      "rights_status": "public_redistribution_authorized_by_maintainer",
       "source_cards": "references/sources/SRW.md",
-      "method_status": "existing_extraction_with_recorded_coverage"
+      "method_status": "existing_extraction_with_recorded_coverage",
+      "rights_confirmation_date": "2026-11-13",
+      "rights_note": "仓库维护者确认已获得本PDF的公开再分发授权；未提供可据以推定其他使用权限的具体许可条款。"
     }
   ]
 }
